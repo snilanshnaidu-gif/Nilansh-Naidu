@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Full Stack Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;1,300&family=DM+Mono:wght@400;500&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ==================== NAVIGATION ==================== -->
+  <nav>
+    <div class="nav-logo">// PORTFOLIO.V1</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <header class="hero" id="home">
+    <div class="hero-tag">Available for Opportunities &nbsp;·&nbsp; Full Stack Developer</div>
+    <h1>
+      Building systems that<br />
+      <em>think, scale,</em><br />
+      and endure.
+    </h1>
+    <p class="hero-sub">
+      I'm a final-year Computer Science student specializing in the MERN stack and AI integration — turning complex problems into clean, production-ready software. Currently seeking full-time roles and internships in software engineering.
+    </p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn-primary">View My Work</a>
+      <a href="mailto:yourname@email.com" class="btn-ghost">Get In Touch</a>
+    </div>
+    <div class="hero-scroll">
+      <span class="scroll-line"></span>
+      <span>Scroll to explore</span>
+    </div>
+  </header>
+
+  <!-- ==================== ABOUT ==================== -->
+  <section id="about">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <div class="section-line"></div>
+      <h2 class="section-title">About Me</h2>
+    </div>
+
+    <div class="about-grid">
+      <!-- Left: Text -->
+      <div class="about-text">
+        <p>
+          I'm a <strong>final-year B.Tech Computer Science student</strong> with a deep focus on full-stack development and machine learning engineering. My journey began with curiosity about how products work — and evolved into a rigorous practice of building them.
+        </p>
+        <p>
+          What separates me from other developers is my ability to bridge the gap between <strong>academic theory and real-world engineering</strong>. Every project I take on is designed to solve a genuine problem, ship production-quality code, and integrate intelligent systems where they genuinely add value.
+        </p>
+        <p>
+          I thrive in the intersection of <strong>backend architecture, AI integration, and developer experience</strong> — building systems that are not just functional, but maintainable, performant, and a joy to work with.
+        </p>
+      </div>
+
+      <!-- Right: Stats -->
+      <div class="about-stats">
+        <div class="stat-card">
+          <div class="stat-num">2+</div>
+          <div class="stat-label">Production Projects</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">8.7</div>
+          <div class="stat-label">CGPA / 10.0</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">3</div>
+          <div class="stat-label">AI Models Deployed</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">∞</div>
+          <div class="stat-label">Problems Unsolved</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PROJECTS ==================== -->
+  <section id="projects">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <div class="section-line"></div>
+      <h2 class="section-title">Projects</h2>
+    </div>
+
+    <!-- PROJECT 1 -->
+    <div class="project-card">
+      <div class="project-header">
+        <span class="project-index">PROJECT / 001</span>
+        <div class="project-tags">
+          <span class="tag ai">AI-Powered</span>
+          <span class="tag">Full Stack</span>
+          <span class="tag">REST API</span>
+        </div>
+      </div>
+      <div class="project-body">
+        <h3 class="project-title">SmartHire — AI Recruitment Engine</h3>
+        <div class="project-tagline">Reducing hiring bias · Accelerating candidate evaluation · MERN + OpenAI</div>
+        <div class="csi-grid">
+          <div class="csi-block">
+            <div class="csi-label">Challenge</div>
+            <p>Recruiters at small companies spend 40+ hours/week manually screening resumes, introducing unconscious bias and missing qualified candidates outside their immediate network.</p>
+          </div>
+          <div class="csi-block">
+            <div class="csi-label">Solution</div>
+            <p>Built a full-stack platform with an AI-powered semantic matching engine using OpenAI embeddings. Resumes are parsed, vectorized, and ranked against job descriptions in real-time — with explainable scoring and bias-mitigation filters.</p>
+          </div>
+          <div class="csi-block">
+            <div class="csi-label">Impact</div>
+            <p>Reduced average screening time by <strong>73%</strong> in beta testing. Increased diverse candidate shortlisting by 38%. Deployed to 3 beta companies with 200+ active job postings.</p>
+          </div>
+        </div>
+        <div class="project-stack">
+          <span class="stack-pill">React</span>
+          <span class="stack-pill">Node.js</span>
+          <span class="stack-pill">MongoDB</span>
+          <span class="stack-pill">Express</span>
+          <span class="stack-pill">OpenAI API</span>
+          <span class="stack-pill">Pinecone</span>
+          <span class="stack-pill">JWT Auth</span>
+          <span class="stack-pill">Docker</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJECT 2 -->
+    <div class="project-card">
+      <div class="project-header">
+        <span class="project-index">PROJECT / 002</span>
+        <div class="project-tags">
+          <span class="tag">Real-Time</span>
+          <span class="tag">WebSocket</span>
+          <span class="tag ai">ML-Integrated</span>
+        </div>
+      </div>
+      <div class="project-body">
+        <h3 class="project-title">DevPulse — Engineering Analytics Dashboard</h3>
+        <div class="project-tagline">Team velocity tracking · Burnout prediction · GitHub + Jira integration</div>
+        <div class="csi-grid">
+          <div class="csi-block">
+            <div class="csi-label">Challenge</div>
+            <p>Engineering managers lacked real-time visibility into team health and velocity. Burnout and bottlenecks were only identified retroactively, after damage was done.</p>
+          </div>
+          <div class="csi-block">
+            <div class="csi-label">Solution</div>
+            <p>Developed a real-time analytics dashboard aggregating GitHub, Jira, and Slack signals. Integrated a lightweight ML model trained on public dataset patterns to predict team burnout risk 2 weeks in advance, with actionable intervention recommendations.</p>
+          </div>
+          <div class="csi-block">
+            <div class="csi-label">Impact</div>
+            <p>Achieved <strong>82% burnout prediction accuracy</strong> in validation testing. Presented at university tech symposium. Shortlisted for state-level student innovation award (Top 10).</p>
+          </div>
+        </div>
+        <div class="project-stack">
+          <span class="stack-pill">React</span>
+          <span class="stack-pill">Python / FastAPI</span>
+          <span class="stack-pill">PostgreSQL</span>
+          <span class="stack-pill">WebSockets</span>
+          <span class="stack-pill">scikit-learn</span>
+          <span class="stack-pill">GitHub API</span>
+          <span class="stack-pill">Redis</span>
+          <span class="stack-pill">AWS EC2</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SKILLS ==================== -->
+  <section id="skills">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <div class="section-line"></div>
+      <h2 class="section-title">Skill Architecture</h2>
+    </div>
+
+    <div class="skills-grid">
+
+      <!-- Core Development -->
+      <div class="skill-category">
+        <div class="skill-cat-title">Core Development</div>
+        <div class="skill-item">
+          <span class="skill-name">JavaScript / TypeScript</span>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:92%"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">React.js / Next.js</span>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:88%"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Node.js / Express</span>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:85%"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Python / FastAPI</span>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:80%"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">MongoDB / PostgreSQL</span>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:78%"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">REST / GraphQL APIs</span>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:83%"></div></div>
+        </div>
+      </div>
+
+      <!-- Tools & DevOps -->
+      <div class="skill-category">
+        <div class="skill-cat-title">Tools &amp; DevOps</div>
+        <div class="skill-item">
+          <span class="skill-name">Git / GitHub Actions</span>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:90%"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Docker / Kubernetes</span>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:70%"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">AWS (EC2, S3, Lambda)</span>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:72%"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Redis / Caching</span>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:68%"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">CI/CD Pipelines</span>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:75%"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Linux / Bash Scripting</span>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:73%"></div></div>
+        </div>
+      </div>
+
+      <!-- Soft Skills -->
+      <div class="skill-category">
+        <div class="skill-cat-title">Soft Skills</div>
+        <div class="skill-item">
+          <span class="skill-name">Systems Thinking</span>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:95%"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Technical Writing</span>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:85%"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Cross-Team Collaboration</span>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:88%"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Problem Decomposition</span>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:92%"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Agile / Scrum Workflow</span>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:80%"></div></div>
+        </div>
+        <div class="skill-item">
+          <span class="skill-name">Mentorship / Teaching</span>
+          <div class="skill-bar-bg"><div class="skill-bar-fill" style="width:78%"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ATS Keywords -->
+    <div class="ats-section">
+      <div class="ats-title">// ATS-Optimized Keywords</div>
+      <div class="ats-cloud">
+        <span class="ats-keyword">Full Stack Development</span>
+        <span class="ats-keyword">RESTful API Design</span>
+        <span class="ats-keyword">Machine Learning Integration</span>
+        <span class="ats-keyword">Cloud Deployment</span>
+        <span class="ats-keyword">Agile Development</span>
+        <span class="ats-keyword">Microservices Architecture</span>
+        <span class="ats-keyword">CI/CD Pipeline</span>
+        <span class="ats-keyword">Real-Time Systems</span>
+        <span class="ats-keyword">AI/ML Engineering</span>
+        <span class="ats-keyword">Database Optimization</span>
+        <span class="ats-keyword">Software Engineering</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT ==================== -->
+  <section id="contact" class="contact-section">
+    <span class="section-num">04</span>
+    <h2 class="contact-heading">
+      Let's build something <em>remarkable.</em>
+    </h2>
+    <p class="contact-sub">
+      Open to software engineering roles, internships, and technical collaborations. If you're working on something interesting, I'd love to hear about it.
+    </p>
+    <a href="mailto:yourname@email.com" class="btn-primary">yourname@email.com</a>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer>
+    <div class="footer-copy">© 2025 · Designed &amp; Built by You · All Rights Reserved</div>
+    <div class="footer-links">
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">Resume</a>
+      <a href="#">Twitter</a>
+    </div>
+  </footer>
+
+</body>
+</html>
